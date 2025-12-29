@@ -1,0 +1,17 @@
+model-settings:
+  #prediction-threshold: 0.23 #minimum confidence (0 to 1) (confiança mínima (0 a 1))
+  prediction-threshold: 0.20 # Lowered slightly for more sensitive detection
+  model-name: 'ViT-B/32'
+  device: 'cpu' #switch to 'cuda' if you have GPU (troque para 'cuda' se tiver GPU)
+
+label-settings:
+  labels:
+    - "Ringelmann 5: very dense black smoke, thick soot, 100% opacity"
+    - "Ringelmann 4: dense dark grey smoke, heavy soot, 80% opacity"
+    - "Ringelmann 3: dark grey smoke, visible pollution, 60% opacity"
+    - "Ringelmann 2: grey smoke, moderate emissions, 40% opacity"
+    - "Ringelmann 1: light grey smoke, faint emissions, 20% opacity"
+    - "Water vapor: white steam, clean emissions, normal industrial process, 0% opacity"
+    - "Chemical vapors: yellowish or brownish toxic gas, chemical fumes"
+    - "No emissions: clear sky, clean chimney stack, no visible smoke"
+  default-label: "No emissions: clear sky, clean chimney stack"

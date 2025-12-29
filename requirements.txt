@@ -1,0 +1,9 @@
+numpy
+requests
+git+https://github.com/openai/CLIP.git
+matplotlib
+torch
+torchvision
+Pillow
+opencv-python
+pyyaml
